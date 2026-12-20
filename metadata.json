@@ -1,0 +1,9 @@
+{
+  "name": "BST global",
+  "description": "منصة BST global بتصميم فاخر باللونين الأسود والذهبي لتسجيل الدخول وإنشاء الحسابات وخدمة العملاء.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+```[span_0](start_span)[span_0](end_span)
+
+بعد الضغط على **Commit changes...** وحفظه، اكتب **6** لأرسل لك `.env.example`[span_1](start_span)[span_1](end_span).
